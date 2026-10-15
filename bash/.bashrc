@@ -41,3 +41,5 @@ esac
 
 # <<< juliaup initialize <<<
 
+# ls
+alias ls='ls --color'
