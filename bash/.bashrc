@@ -21,9 +21,6 @@ export FONTCONFIG_PATH=~/.local/share/fonts:$FONTCONFIG_PATH
 export EDITOR="helix"
 alias hx="helix"
 
-export PATH=$PATH:/home/niraj/.local/bin
-# append gmsh binary to path variable 
-export PATH=$PATH:/home/niraj/gmsh/bin
 export PATH=$PATH:/home/niraj/opt/bin
 
 # >>> juliaup initialize >>>
@@ -43,3 +40,13 @@ esac
 
 # ls
 alias ls='ls --color'
+
+export PATH=$PATH:~/scripts
+
+# unalias rm 2>/dev/null
+# rm() {
+#   echo "Use trash-put(tp) instead." >&2
+#   return 1
+# }
+
+. "$HOME/.local/bin/env"

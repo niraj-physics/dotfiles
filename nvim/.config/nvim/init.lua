@@ -832,13 +832,13 @@ require('lazy').setup({
     priority = 1000,
     -- config = function() vim.cmd.colorscheme 'kanagawa-wave' end,
   },
-  {
-    'miikanissi/modus-themes.nvim',
-    priority = 1000,
-    config = function()
-      -- vim.cmd.colorscheme 'modus_vivendi' -- or 'modus_operandi' for light
-    end,
-  },
+  -- {
+  --   'miikanissi/modus-themes.nvim',
+  --   priority = 1000,
+  --   config = function()
+  --     vim.cmd.colorscheme 'modus_vivendi' -- or 'modus_operandi' for light
+  --   end,
+  -- },
   -- Highlight todo, notes, etc in comments
   {
     'folke/todo-comments.nvim',
