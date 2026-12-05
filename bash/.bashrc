@@ -50,3 +50,10 @@ export PATH=$PATH:~/scripts
 # }
 
 . "$HOME/.local/bin/env"
+
+# petsc slepc
+export PETSC_DIR=/home/niraj/petsc
+export PETSC_ARCH=arch-linux-c-debug
+
+export SLEPC_DIR=/home/niraj/slepc
+
