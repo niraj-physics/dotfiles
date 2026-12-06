@@ -6,10 +6,12 @@ boost
 brightnessctl
 bspwm
 cuda
+doxygen
 efibootmgr
 firefox
 git
 gnuplot
+graphviz
 gsl
 gst-plugin-pipewire
 htop
@@ -45,7 +47,10 @@ sof-firmware
 stow
 sudo
 sxhkd
+trash-cli
+tree
 ttf-dejavu
+valgrind
 vim
 vpl-gpu-rt
 vulkan-intel
