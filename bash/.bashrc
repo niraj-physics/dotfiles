@@ -18,8 +18,7 @@ export FONTCONFIG_PATH=~/.local/share/fonts:$FONTCONFIG_PATH
 
 
 # setup default editor $EDITOR
-export EDITOR="helix"
-alias hx="helix"
+export EDITOR="nvim"
 
 export PATH=$PATH:/home/niraj/opt/bin
 
@@ -57,3 +56,4 @@ export PETSC_ARCH=arch-linux-c-debug
 
 export SLEPC_DIR=/home/niraj/slepc
 
+alias rm='echo "This is not the command you are looking for."; false'
