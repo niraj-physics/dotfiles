@@ -9,6 +9,7 @@ cmake
 cuda
 doxygen
 efibootmgr
+fd
 firefox
 git
 gnuplot
@@ -44,6 +45,7 @@ pipewire-jack
 pipewire-pulse
 power-profiles-daemon
 redshift
+ripgrep
 scdoc
 smartmontools
 sof-firmware

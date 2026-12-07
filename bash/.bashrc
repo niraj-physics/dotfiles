@@ -22,31 +22,11 @@ export EDITOR="nvim"
 
 export PATH=$PATH:/home/niraj/opt/bin
 
-# >>> juliaup initialize >>>
-
-# !! Contents within this block are managed by juliaup !!
-
-case ":$PATH:" in
-    *:/home/niraj/.juliaup/bin:*)
-        ;;
-
-    *)
-        export PATH=/home/niraj/.juliaup/bin${PATH:+:${PATH}}
-        ;;
-esac
-
-# <<< juliaup initialize <<<
-
 # ls
 alias ls='ls --color'
 
-export PATH=$PATH:~/scripts
+export PATH=$PATH:/home/niraj/.cargo/bin
 
-# unalias rm 2>/dev/null
-# rm() {
-#   echo "Use trash-put(tp) instead." >&2
-#   return 1
-# }
 
 . "$HOME/.local/bin/env"
 
