@@ -5,6 +5,7 @@ bluez-utils
 boost
 brightnessctl
 bspwm
+cmake
 cuda
 doxygen
 efibootmgr
@@ -35,6 +36,7 @@ network-manager-applet
 networkmanager
 nsight-compute
 nsight-systems
+openmpi
 picom
 pipewire
 pipewire-alsa
@@ -42,6 +44,7 @@ pipewire-jack
 pipewire-pulse
 power-profiles-daemon
 redshift
+scdoc
 smartmontools
 sof-firmware
 stow
